@@ -1,0 +1,61 @@
+{
+  "source": "HYG v4.1 / Gaia DR3, J2000 degrees; compiled by Night Whisper Star Party",
+  "stars": [
+    {
+      "hip": 31216,
+      "ra": 98.22594,
+      "dec": 7.332965,
+      "magnitude": 4.47,
+      "epoch_year": 2000.0
+    },
+    {
+      "hip": 31385,
+      "ra": 98.692995,
+      "dec": 7.572482,
+      "magnitude": 6.44,
+      "epoch_year": 2000.0
+    },
+    {
+      "hip": 31724,
+      "ra": 99.549375,
+      "dec": 7.14823,
+      "magnitude": 7.43,
+      "epoch_year": 2000.0
+    },
+    {
+      "hip": 31787,
+      "ra": 99.69969,
+      "dec": 6.901884,
+      "magnitude": 6.94,
+      "epoch_year": 2000.0
+    },
+    {
+      "hip": 31996,
+      "ra": 100.289235,
+      "dec": 8.984724,
+      "magnitude": 6.53,
+      "epoch_year": 2000.0
+    },
+    {
+      "hip": 32094,
+      "ra": 100.571415,
+      "dec": 7.397825,
+      "magnitude": 6.86,
+      "epoch_year": 2000.0
+    },
+    {
+      "hip": 32463,
+      "ra": 101.635065,
+      "dec": 8.587153,
+      "magnitude": 5.92,
+      "epoch_year": 2000.0
+    },
+    {
+      "hip": 32533,
+      "ra": 101.83263,
+      "dec": 8.037254,
+      "magnitude": 4.77,
+      "epoch_year": 2000.0
+    }
+  ]
+}

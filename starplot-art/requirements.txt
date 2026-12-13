@@ -1,0 +1,2 @@
+starplot>=0.22.0
+cairosvg>=2.7

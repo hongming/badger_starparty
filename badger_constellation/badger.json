@@ -1,0 +1,71 @@
+{
+  "id": "CON modern Bad",
+  "lines": [
+    [
+      31216,
+      31385,
+      31996,
+      32463,
+      32533
+    ],
+    [
+      31216,
+      31724,
+      31787
+    ],
+    [
+      31385,
+      31724
+    ],
+    [
+      32463,
+      32094
+    ]
+  ],
+  "image": {
+    "file": "badger.png",
+    "size": [
+      640,
+      464
+    ],
+    "anchors": [
+      {
+        "pos": [
+          575.9,
+          342.6
+        ],
+        "hip": 31216
+      },
+      {
+        "pos": [
+          84.8,
+          160.8
+        ],
+        "hip": 32463
+      },
+      {
+        "pos": [
+          237.5,
+          333.8
+        ],
+        "hip": 32094
+      }
+    ]
+  },
+  "common_name": {
+    "english": "Badger",
+    "byname": "Flying Badger",
+    "native": "飞獾",
+    "context": "proposed binocular asterism in Monoceros"
+  },
+  "iau": "Bad",
+  "source_repository": "nightwhisper/badger-starparty",
+  "source_commit": "local",
+  "source_path": "badger_constellation",
+  "credit": {
+    "proposal": "Night Whisper Star Party",
+    "illustration": "Adapted from the DBCLS Japanese badger illustration (CC BY 4.0); grayscale and star-frame warp by Night Whisper Star Party.",
+    "data": "HYG v4.1 / Gaia DR3, J2000",
+    "format": "starplot-art data schema (two JSON files + RGBA illustration)"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "badger",
+  "region": "World",
+  "classification": ["personal"],
+  "fallback_to_international_names": true,
+  "constellations": [
+    {
+      "id": "CON badger Bad",
+      "lines": [
+        [31216, 31385, 31996, 32463, 32533],
+        [31216, 31724, 31787],
+        [31385, 31724],
+        [32463, 32094]
+      ],
+      "image": {
+        "file": "illustrations/badger.png",
+        "size": [1024, 1024],
+        "anchors": [
+          {"pos": [1004, 636], "hip": 31216},
+          {"pos": [70, 291], "hip": 32463},
+          {"pos": [361, 620], "hip": 32094}
+        ]
+      },
+      "common_name": {
+        "english": "Badger",
+        "native": "飞獾",
+        "pronounce": "fei huan",
+        "context": "proposed binocular asterism in Monoceros"
+      }
+    }
+  ]
+}
