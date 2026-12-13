@@ -138,6 +138,10 @@ ux,uy=pB[0]-pA[0],pB[1]-pA[1]; L=math.hypot(ux,uy); ux,uy=ux/L,uy/L
 arrow((pA[0]+ux*18,pA[1]+uy*18),(pB[0]-ux*20,pB[1]-uy*20),INK,width=3)
 mx,my=(pA[0]+pB[0])/2,(pA[1]+pB[1])/2
 d.text((mx+14,my-30),"② 西南 3.25°",fill=INK,font=f_lab)
+# step 2 badge on the route
+bx2,by2=pA[0]+ux*L*0.35,pA[1]+uy*L*0.35
+d.ellipse([bx2-17,by2-17,bx2+17,by2+17],fill=INK)
+d.text((bx2-7,by2-12),"2",fill=(255,255,255),font=f_badge)
 # labels
 for p,lab,off,col in [(A13,"13 Mon · 鼻尖",(18,22),INK),(A14,"14 Mon · 眼",(-84,-38),INK),
                       (A16,"16 Mon · 臀/尾根",(-112,-34),INK),(A17,"17 Mon · 尾尖",(-24,18),INK),
