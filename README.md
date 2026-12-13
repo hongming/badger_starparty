@@ -1,10 +1,67 @@
-# 飞獾计划 · Badger Atlas
+# 飞獾座 · Badger
 
-> 在 1–5° 的视场里，用真实恒星和深空天体，寻找并命名下一个星座。
+> 在麒麟座的一片“空白天区”里，用八颗真实恒星，拼出一只低头拱土的小獾。
 
-这不是一个 IAU 官方星座，而是一个**可复用的方法 + 一个完整样例**：我们在麒麟座（Monoceros）里，用八颗真实恒星拼出一只低头拱土的小獾，并把它做成了星图、寻星卡、插画、JSON 数据和可安装的 Stellarium 星空文化。
+<p align="center">
+  <a href="badger_constellation/badger_cover.png"><img src="badger_constellation/badger_cover.png" width="760" alt="飞獾座寻星图：八颗真实恒星连成一只低头拱土的小獾"></a>
+</p>
 
-你可以把这里当成“下一个新星座”的起点：换一个动物、换一片天区、换一个季节，照着同样的流程再做一遍。
+**飞獾座（Badger）** 是夜语星趴为冬季 Star Party 设计的一组**双筒星象（asterism）**：八颗真实恒星连成一只低头拱土的小獾，整体跨度约 **3.6°**，完整落在 **5° 双筒视场**内；从鼻尖向东北约 3.25° 的 S Mon，是 1° 望远镜里的圣诞树星团（NGC 2264）树基。它不是国际天文学联合会（IAU）划定的 88 个星座，而是麒麟座里一组有名字、有故事、可以亲手找到的星象。
+
+| 一眼看懂 | |
+|---|---|
+| **在哪里** | 麒麟座 Monoceros，猎户座与双子座之间 |
+| **长什么样** | 低头拱土的小獾：13 Mon 鼻尖、14 Mon 眼、16 Mon 臀、17 Mon 尾尖 |
+| **多大** | 八颗星，跨度约 3.6°，5° 双筒可完整装下 |
+| **什么时候看** | 冬季 1–2 月 20:00–23:00；上海 2026-12-13 01:14 模拟 |
+| **用什么看** | 5° 双筒看全身；1° 望远镜看 S Mon + NGC 2264 |
+| **性质** | 新提出的双筒星象，非 IAU 官方星座 |
+
+## 故事
+
+> 每年冬天，当猎户升起，一只小獾便会从银河深处飞来。
+>
+> 它越过麒麟的背脊，在一棵由星星组成的圣诞树下，寻找自己的家。
+>
+> 如果你有一副双筒望远镜，或许就能找到它。
+>
+> 它叫飞獾。
+
+## 三步找到飞獾
+
+1. **找树。** 先认猎户腰带三星，再看肩头泛红的参宿四。从参宿四向东约 11°、稍偏北，找到伴着一小群星的亮星 **S Mon**——圣诞树星团的树基。用星图软件搜 **NGC 2264** 也能定位。
+2. **找鼻尖。** 从 S Mon 向西南（PA 218°）扫约 **3.25°**，落到亮星 **13 Mon**（4.47 等）。它左上方约半度的暗星 **14 Mon**（6.44 等）是眼睛。
+3. **补齐八星。** 从鼻尖向东略偏北，依次连到 **14 Mon 眼 → HIP 31996 背 → 16 Mon 臀 → 17 Mon 尾尖**；再用 HIP 31724 / 31787 补前腿，HIP 32094 补后脚尖。整只獾横跨约 3.6°。
+
+<p align="center">
+  <a href="badger_constellation/finder_card_print.png"><img src="badger_constellation/finder_card_print.png" width="900" alt="A5 寻星卡：左侧为飞獾八星图，右侧为三步说明"></a>
+</p>
+
+> 上图是 A5 寻星卡。左图黑圈 1 / 2 / 3 对应上面三步；虚线箭头从 S Mon 指向鼻尖 13 Mon。
+
+星图北向上、东在左；观测时转动星图，让 13 Mon 与 17 Mon 的方向和眼前一致。
+
+## 它在天上的哪里
+
+<p align="center">
+  <a href="badger_constellation/stellarium_preview_located.jpg"><img src="badger_constellation/stellarium_preview_located.jpg" width="900" alt="Stellarium 广角星空：猎户座、双子座与飞獾座的位置"></a>
+</p>
+
+上海 · 2026 年 12 月 13 日 01:14（北京时间，UTC+08:00）· Stellarium 25.3 · 视场 75°。猎户座在右下，双子座在上方，金圈内就是飞獾座。
+
+## 只看飞獾
+
+<p align="center">
+  <a href="starplot-art/badger_only.png"><img src="starplot-art/badger_only.png" width="720" alt="starplot-art 渲染的飞獾座特写：八星连线与 5° 双筒视场"></a>
+</p>
+
+这是 `starplot-art` 渲染的单星座版本：只保留飞獾的八星连线、插画和 5° 双筒视场。想看它与猎户座、双子座同框的浅色广角版，见 [`starplot-art/badger_field.png`](starplot-art/badger_field.png)。
+
+更多图与数据：[`badger_constellation/`](badger_constellation/)（5° 图、1° 獾窝、寻星卡、盲测版、JSON）· [`index.html`](index.html)（新手图文导览）· [`starplot-art/`](starplot-art/)（StarPlot 渲染套件）。
+
+想研究背后的做法？跳到 [方法：从零找到下一个星座](#方法从零找到下一个星座) 和 [AI 提示词](#ai-提示词)；想换一只动物再做一遍，从 [新星座检查清单](#新星座检查清单) 开始。
+
+这个仓库既是一只獾的完整样例，也是一套可复用的方法：换一只动物、换一片天区、换一个季节，照着同样的流程再做一遍。
 
 ---
 
@@ -23,6 +80,7 @@
 ```text
 badger_starparty/
 ├── index.html                     # 新手导览页
+├── index.pdf                      # 导览页 PDF
 ├── README.md                      # 本文件：方法、算法、提示词、清单
 ├── scripts/                       # 可复现的 Python 脚本
 │   ├── README.md                  # 脚本说明、数据、运行方式
@@ -48,12 +106,14 @@ badger_starparty/
 │   ├── badger.json                # starplot-art 格式（连线 + 3 锚点）
 │   ├── badger-stars.json          # 八星坐标/星等
 │   ├── badger.png                 # 640×464 RGBA 插画（无实线轮廓）
+│   ├── badger_cover.png           # README 首图：方形八星寻星图
 │   ├── badger_5deg_art.png        # 5° 双筒图
 │   ├── badger_1deg.png            # 1° 獾窝图
 │   ├── finder_card_print.png/.pdf # 白底 A5 寻星卡
 │   ├── finder_card_dark_art.png   # 深色寻星卡
 │   ├── badger_skeleton_blind.png  # 盲测版（只有星和线）
-│   └── stellarium_preview.jpg     # 2026-12-13 01:14 广角截图
+│   ├── stellarium_preview.jpg     # 2026-12-13 01:14 广角截图
+│   └── stellarium_preview_located.jpg # 带“飞獾座”标注的广角图
 └── stellarium/                    # 可直接安装的 Stellarium 星空文化
     ├── badger/                    # 纯飞獾（只有这一只）
     └── badger_modern/             # 飞獾 + 87 个现代星座（无麒麟座）
@@ -61,17 +121,7 @@ badger_starparty/
 
 ---
 
-## 飞獾：一个完整样例
-
-### 故事
-
-> 每年冬天，当猎户升起，一只小獾便会从银河深处飞来。
->
-> 它越过麒麟的背脊，在一棵由星星组成的圣诞树下，寻找自己的家。
->
-> 如果你有一副双筒望远镜，或许就能找到它。
->
-> 它叫飞獾。
+## 飞獾的详细设定
 
 这不是古文明留下的星座，而是我们在麒麟座的一片“空白天区”里，为一次冬季 Star Party 编出来的现代星象（asterism）。天文学上它不是 IAU 星座；但在故事的尺度上，它和猎户、大熊一样，都是人把星星连成动物的尝试。
 

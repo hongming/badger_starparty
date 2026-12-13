@@ -88,7 +88,9 @@
 | `badger_art_preview.png` | 新插画在深色星空上的预览 |
 | `badger_1deg.png` | 1° 望远镜视场图：S Mon + NGC 2264 圣诞树星团/锥状星云，标题「NGC 2264 圣诞树下的獾窝」 |
 | `badger_skeleton_blind.png` | 盲测版：只保留八颗星与四段连线，无标签，用来先看轮廓再揭晓 |
+| `badger_cover.png` | 方形八星寻星图（1496×1492），README 首图；带 1 / 2 / 3 三步黑圈 |
 | `stellarium_preview.jpg` | Stellarium 25.3 广角截图：上海，2026-12-13 01:14（UTC+08:00），视场 75°，完整猎户座与双子座，中央为飞獾（裁自 3420×1980 全屏） |
+| `stellarium_preview_located.jpg` | 同上，加金色圆圈与「飞獾座」标注，便于第一眼定位 |
 
 **插画锚点（`badger.json` 里的三个 `pos`，单位：像素）**
 
